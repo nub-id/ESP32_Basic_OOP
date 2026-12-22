@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../LED_01"
+		},
+		{
+			"name": "Headllight",
+			"path": ".."
+		},
+		{
+			"path": "../../Rock Paper Scissor"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
